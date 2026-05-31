@@ -99,9 +99,9 @@ function initNavigation() {
   hamburger.addEventListener("click", function () {
     hamburger.classList.toggle("active");
     navLinks.classList.toggle("active");
-    document.body.style.overflow = navLinks.classList.contains("active")
-      ? "hidden"
-      : "";
+    document.body.style.overflow = navLinks.classList.contains("active") ?
+      "hidden" :
+      "";
   });
 
   // Close menu when clicking on nav links
@@ -156,12 +156,13 @@ function updateActiveNavLink() {
 // Enhanced Typing Animation
 function initTypingAnimation() {
   const roles = [
-    "Digital Artisan",
+    " Core Java",
     "Creative Developer",
-    "UI/UX Designer",
-    "Frontend Specialist",
+    "Full Stack Developer",
+    "Frontend Developer",
     "Problem Solver",
   ];
+
 
   const roleElement = document.getElementById("roleText");
   if (!roleElement) return;
@@ -316,7 +317,9 @@ function validateForm() {
   let isValid = true;
 
   inputs.forEach((input) => {
-    if (!validateField({ target: input })) {
+    if (!validateField({
+      target: input
+    })) {
       isValid = false;
     }
   });
@@ -449,12 +452,12 @@ function initCreativeAnimations() {
   });
 
   // Decorative stars interaction
-  const stars = document.querySelectorAll(".deco-star");
-  stars.forEach((star) => {
-    star.addEventListener("mouseenter", function () {
-      this.style.animation = "gentleTwinkle 0.6s ease-in-out 2";
-    });
-  });
+  // const stars = document.querySelectorAll(".deco-star");
+  // stars.forEach((star) => {
+  //   star.addEventListener("mouseenter", function () {
+  //     this.style.animation = "gentleTwinkle 0.6s ease-in-out 2";
+  //   });
+  // });
 
   // Floating shapes interaction on scroll
   window.addEventListener(
@@ -486,27 +489,27 @@ function throttle(func, limit) {
   };
 }
 
-function debounce(func, wait) {
-  let timeout;
-  return function executedFunction(...args) {
-    const later = () => {
-      clearTimeout(timeout);
-      func(...args);
-    };
-    clearTimeout(timeout);
-    timeout = setTimeout(later, wait);
-  };
-}
+// function debounce(func, wait) {
+//   let timeout;
+//   return function executedFunction(...args) {
+//     const later = () => {
+//       clearTimeout(timeout);
+//       func(...args);
+//     };
+//     clearTimeout(timeout);
+//     timeout = setTimeout(later, wait);
+//   };
+// }
 
 // Page Loading Animation
-window.addEventListener("load", function () {
-  document.body.style.opacity = "0";
-  document.body.style.transition = "opacity 0.5s ease-in-out";
+// window.addEventListener("load", function () {
+//   document.body.style.opacity = "0";
+//   document.body.style.transition = "opacity 0.5s ease-in-out";
 
-  setTimeout(() => {
-    document.body.style.opacity = "1";
-  }, 100);
-});
+//   setTimeout(() => {
+//     document.body.style.opacity = "1";
+//   }, 100);
+// });
 
 // Performance Optimizations
 const resizeObserver = new ResizeObserver(
@@ -521,21 +524,3 @@ const resizeObserver = new ResizeObserver(
 );
 
 resizeObserver.observe(document.documentElement);
-
-// Console Branding
-console.log(
-  "%c🏛️ Welcome to my Museum-Quality Portfolio!",
-  'color: #8b6f47; font-size: 24px; font-weight: 600; font-family: "Playfair Display", serif;'
-);
-console.log(
-  "%c✨ Inspired by Harvey.ai aesthetics and Louvre sophistication",
-  "color: #6b5b73; font-size: 14px; font-style: italic;"
-);
-console.log(
-  "%c💼 Crafted for GFG Patna Workshop",
-  "color: #7c8471; font-size: 12px;"
-);
-console.log(
-  "%c🎨 Professional • Elegant • Unique",
-  "color: #c19a6b; font-size: 12px; font-weight: 500;"
-);
